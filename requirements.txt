@@ -1,0 +1,14 @@
+yfinance>=1.9.0
+pandas
+numpy
+scipy
+scikit-learn
+arch>=9.0.0
+torch
+matplotlib
+seaborn
+plotly
+shap
+streamlit
+pyarrow
+requests
