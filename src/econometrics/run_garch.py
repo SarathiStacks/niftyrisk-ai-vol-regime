@@ -11,7 +11,7 @@ IN_PATH = PROCESSED_DIR / "master_features.parquet"
 OUT_PATH = PROCESSED_DIR / "master_with_garch.parquet"
 
 ROLLING_WINDOW = 500   # ~2 trading years of history per fit
-REFIT_EVERY = 20       # Refit parameters monthly (every 20 trading days) for speed
+REFIT_EVERY = 1       # Refit parameters monthly (every 20 trading days) for speed
 TRADING_DAYS = 252
 
 
